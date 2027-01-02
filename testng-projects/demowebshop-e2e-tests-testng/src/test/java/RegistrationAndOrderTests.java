@@ -153,7 +153,7 @@ public class RegistrationAndOrderTests extends BaseDriver {
                 .moveToElement(email)
                 .sendKeys(randomGenerator.internet().emailAddress())
                 .sendKeys(Keys.TAB)
-                .sendKeys(randomGenerator.internet().password())
+                .sendKeys(randomGenerator.credentials().password())
                 .sendKeys(Keys.TAB)
                 .sendKeys(Keys.TAB)
                 .sendKeys(Keys.TAB)
